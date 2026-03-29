@@ -1,6 +1,6 @@
 # I am Alan Bo
 
-Grade 10 student interested in algorithms and systems. Applying to CS @ Waterloo.
+student interested in algorithms and systems. Applying to CS @ Waterloo.
 
 ## Competitive Programming
 - **DMOJ**: [_marvick4](https://dmoj.ca/user/_marvick4)
