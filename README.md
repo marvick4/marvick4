@@ -1,4 +1,4 @@
-# I am Alan Bo
+# I am placeholder
 
 student interested in algorithms and systems. Applying to CS @ Waterloo.
 
